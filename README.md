@@ -67,4 +67,4 @@ This lets me practice the same functionality from both sides: manual test design
 - Blocked: 0
 - Defects found: 0
 
-See `test-execution/test-summary.md` for the original 8-test execution summary, [login-edge-cases.md](test-cases/login-edge-cases.md) for the 5 additional negative tests, and [login-test-cases.md](test-cases/login-test-cases.md#tc-login-009--log-out-after-successful-login) for the 1 logout test.
+See [Test Execution Summary](test-execution/test-summary.md) for the overall results of all 14 documented manual test cases.
