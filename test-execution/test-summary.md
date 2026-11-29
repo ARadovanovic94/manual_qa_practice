@@ -13,6 +13,22 @@
 | Dynamic elements | 5 | 5 | 0 | 0 |
 | **Total** | **8** | **8** | **0** | **0** |
 
+## Overall documented results
+
+The initial execution summary above covers 8 manual test cases. Six additional login-related cases were documented separately: five negative login scenarios (TC-LOGIN-004 to TC-LOGIN-008) and one logout scenario (TC-LOGIN-009).
+
+| Test group | Executed | Passed | Failed | Blocked |
+|---|---:|---:|---:|---:|
+| Initial login tests | 3 | 3 | 0 | 0 |
+| Dynamic-element tests | 5 | 5 | 0 | 0 |
+| Additional negative login tests | 5 | 5 | 0 | 0 |
+| Logout test | 1 | 1 | 0 | 0 |
+| **Total** | **14** | **14** | **0** | **0** |
+
+The additional negative login scenarios are documented in [login-edge-cases.md](../test-cases/login-edge-cases.md). The logout scenario is documented as TC-LOGIN-009 in [login-test-cases.md](../test-cases/login-test-cases.md).
+
+These are previously recorded manual execution results, not results from a new test run.
+
 ## Login
 
 - TC-LOGIN-001 — Successful login with valid credentials: Pass
